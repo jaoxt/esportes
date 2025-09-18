@@ -1,0 +1,36 @@
+.header {
+  background: var(--accent);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+.menu li a {
+  padding: 0.3rem 0.7rem;
+  border-radius: 8px;
+  color: white;
+}
+.menu li:hover a { background: rgba(255,255,255,0.2); }
+.active a {
+  background: rgba(255,255,255,0.3);
+}
